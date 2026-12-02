@@ -132,6 +132,7 @@
     { "name": "Wind Waker (Web)", "url": "https://wind-waker-threejs.com/", "category": "showcase", "desc": "Legend of Zelda Wind Waker recreation in Three.js — cel shading and stylized water study.", "tags": ["free", "game"] },
     { "name": "Putt Day", "url": "https://putt.day/", "category": "showcase", "desc": "Daily mini-golf in the browser — tight physics and short sessions.", "tags": ["free", "game"] },
     { "name": "Vesper Fall", "url": "https://vesperfall.mengto.chatgpt.site/", "category": "showcase", "desc": "Playable isometric action RPG built with Three.js agent skills — camera, VFX, audio, combat, monsters. Assets open-sourced via its asset catalog.", "tags": ["free", "game"] },
+    { "name": "Warship Workshop", "url": "https://antgames.ai/play/warship-workshop/", "category": "showcase", "desc": "Free 3D warship builder and space auto battler in Three.js / WebGL2 — 289 parts, 30 hulls, tactics, and a 1000-place ladder.", "tags": ["free", "game"] },
 
     { "name": "vite-three-js template", "url": "https://github.com/doinel1a/vite-three-js", "category": "templates", "desc": "Vite + Three.js starter template with hot reload, ESLint and structure out of the box.", "github": "doinel1a/vite-three-js", "tags": ["free", "template"] },
     { "name": "Three.js TypeScript Boilerplate", "url": "https://sbcode.net/threejs/create-threejs-boilerplate/", "category": "templates", "desc": "Sean Bradley's guide + boilerplate for a Vite + TypeScript Three.js project.", "tags": ["free", "template"] },
